@@ -25,6 +25,7 @@ export function useSoundPlayers() {
     useSeamlessLoop(SOUNDS.nature.waterfall.audio),
     useSeamlessLoop(SOUNDS.nature.windstorm.audio),
     useSeamlessLoop(SOUNDS.household.air_conditioner.audio),
+    useSeamlessLoop(SOUNDS.household.fan1.audio),
     useSeamlessLoop(SOUNDS.calm.binaural_beats_theta.audio),
     useSeamlessLoop(SOUNDS.urban.bar_ambience.audio),
     useSeamlessLoop(SOUNDS.sleep.delta_waves.audio),
